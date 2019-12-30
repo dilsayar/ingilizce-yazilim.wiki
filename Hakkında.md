@@ -1,0 +1,1 @@
+[Yazılım için İngilizce](https://www.youtube.com/watch?v=X4llR_glNDw&list=PLi35DK8T_m03s9wX8YiW2T-SPq8Axj9SE) video eğitim serisinin amacı yazılım alanında çalışan kişilerin İngilizce programlama üzerine kaynak ve dersleri daha rahat takip edebilmesine yardımcı olmak. 
