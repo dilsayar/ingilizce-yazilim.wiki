@@ -1,1 +1,1 @@
-Welcome to the ingilizce-yazilim wiki!
+Yazılım için İngilizce wiki sayfasına hoş geldiniz!
