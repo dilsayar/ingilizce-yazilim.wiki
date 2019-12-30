@@ -1,0 +1,1 @@
+Yazılım için İngilizce serisinin wiki sayfasına hoş geldiniz!
